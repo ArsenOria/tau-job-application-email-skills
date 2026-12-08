@@ -1,0 +1,7 @@
+{
+  "script": "skills/application-email-compliance/scripts/check_email.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}

@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Review whether my existing draft and approved attachments are ready to send.",
+    "List remaining manual checks before I submit by email.",
+    "Confirm whether these approvals match the current draft."
+  ],
+  "should_not_trigger": [
+    "Send an application to the hiring manager.",
+    "Draft a cold outreach message.",
+    "Review my resume wording for role keywords."
+  ]
+}

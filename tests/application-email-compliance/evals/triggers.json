@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Check the recipient and role code in my application email draft.",
+    "Does this application-by-email attachment list meet the job posting?",
+    "Audit this existing email draft header and file manifest against the post."
+  ],
+  "should_not_trigger": [
+    "Write me a new cover letter.",
+    "Send my application from my mailbox.",
+    "Find the company recruiting address."
+  ]
+}

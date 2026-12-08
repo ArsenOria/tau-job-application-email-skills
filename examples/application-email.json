@@ -1,0 +1,26 @@
+{
+  "instructions": {
+    "application_id": "OPS-24",
+    "source": "POST-OPS-24",
+    "recipient": "apply@aster-station.example",
+    "subject": {"mode": "token", "value": "OPS-24"},
+    "attachments": [
+      {"id": "resume", "rule": "required", "filename": "Resume-OPS-24.pdf"},
+      {"id": "work-sample", "rule": "required"},
+      {"id": "references", "rule": "optional"},
+      {"id": "identity-scan", "rule": "forbidden"}
+    ]
+  },
+  "draft": {
+    "draft_id": "OPS-24-R2",
+    "recipient": "apply@ASTER-STATION.example",
+    "subject": "Application / OPS-24 — Operations Associate",
+    "attachments": [{"id": "resume", "filename": "Resume-OPS-24.pdf"}]
+  },
+  "review": {
+    "application_id": "OPS-24",
+    "draft_id": "OPS-24-R2",
+    "claims_approved": null,
+    "approved_attachments": [{"id": "resume", "filename": "Resume-OPS-24.pdf"}]
+  }
+}

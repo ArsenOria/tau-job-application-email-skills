@@ -1,0 +1,65 @@
+{
+  "license": "MIT",
+  "year": 2026,
+  "holder": "Oria One Inc.",
+  "version": "0.1.0",
+  "release_date": "2026-12-09",
+  "independent": false,
+  "security": {
+    "mode": "email",
+    "address": "team@get-tau.com"
+  },
+  "python_unittest": true,
+  "project": "Tau - Job Application Email Template Review Claude Skills",
+  "sources": [
+    {
+      "name": "Tau",
+      "url": "https://get-tau.com",
+      "role": "Brand name, logo glyph and colors from the site header; product description."
+    },
+    {
+      "name": "Tau pricing",
+      "url": "https://get-tau.com/pricing",
+      "role": "Published pricing, daily application limits, trial and Autopilot plan availability."
+    },
+    {
+      "name": "Claude Code plugin marketplaces",
+      "url": "https://code.claude.com/docs/en/plugins/create-marketplace",
+      "role": "Marketplace and plugin manifest format."
+    },
+    {
+      "name": "Simple Icons",
+      "url": "https://simpleicons.org",
+      "role": "CC0 SVG data for the company logos in the preview; the marks belong to their owners and appear only as illustrations."
+    },
+    {
+      "name": "LinkedIn Help: Automated activity on LinkedIn",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a1341543",
+      "role": "Policy on unauthorized automation and potential account restrictions."
+    },
+    {
+      "name": "Tau LinkedIn Easy Apply automation",
+      "url": "https://get-tau.com/linkedin-easy-apply-automation",
+      "role": "Hosted form filling, missing questions, approval, LinkedIn application submission and optional Autopilot."
+    },
+    {
+      "name": "San José State Career Center: Resume, CV & Cover Letter Guide",
+      "url": "https://careercenter.sjsu.edu/resources/resume-cover-letter-guide/",
+      "role": "Employer directions, recipient, subject, and attachment review for emailed applications."
+    },
+    {
+      "name": "University of San Francisco Career Services: Emailing Applications",
+      "url": "https://myusf.usfca.edu/career-services/career-resources/resumes-cover-letters/emailing-applications",
+      "role": "How to prioritize the role posting’s recipient, subject and file guidance."
+    },
+    {
+      "name": "RFC 5321 §2.4",
+      "url": "https://www.rfc-editor.org/rfc/rfc5321.html#section-2.4",
+      "role": "Mailbox local-part and domain case semantics."
+    }
+  ],
+  "release_summary": [
+    "Check supplied draft recipient, subject and attachment metadata against the employer’s instructions.",
+    "Check recorded claim and material approvals scoped to the exact application and current draft revision."
+  ]
+}

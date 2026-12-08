@@ -1,0 +1,1 @@
+Use the application-email-compliance skill with application-email.json. Run the exact bundled Python command directly in Bash and return its full Markdown unchanged. Use Read for the bundled documentation if needed.

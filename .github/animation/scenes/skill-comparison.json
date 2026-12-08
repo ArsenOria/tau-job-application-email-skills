@@ -1,0 +1,101 @@
+{
+  "id": "skill-comparison",
+  "title": "Job Application Email Claude Skills",
+  "badge": "Illustration · example employers, not Tau customers",
+  "left_title": "Claude skills, without Tau",
+  "left_tag": "Open source",
+  "prompt": "Check my application email draft before I send it.",
+  "left_blocks": [
+    {
+      "type": "skill",
+      "name": "application-email-compliance"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Instruction checks satisfied",
+          "right": "5 of 6",
+          "kind": "good"
+        },
+        {
+          "text": "Required work sample",
+          "right": "Missing",
+          "kind": "warn"
+        }
+      ]
+    },
+    {
+      "type": "skill",
+      "name": "application-email-readiness"
+    },
+    {
+      "type": "rows",
+      "items": [
+        {
+          "text": "Manual send review",
+          "right": "2 open checks",
+          "kind": "warn"
+        },
+        {
+          "text": "Claim review",
+          "right": "Unrecorded",
+          "kind": "info"
+        }
+      ]
+    }
+  ],
+  "left_footer": "Synthetic draft metadata. Check the actual message and files before sending.",
+  "right_title": "Tau job search agent",
+  "right_kind": "documented",
+  "right_tag": "Tau Starter",
+  "resume": "Example_Operations_Resume.pdf",
+  "daily_limit": 5,
+  "jobs": [
+    {
+      "title": "Operations Program Associate",
+      "company": "Stripe",
+      "where": "United States · Hybrid",
+      "score": 94,
+      "logo": "stripe"
+    },
+    {
+      "title": "Service Operations Analyst",
+      "company": "Spotify",
+      "where": "United States · Hybrid",
+      "score": 90,
+      "logo": "spotify"
+    },
+    {
+      "title": "Marketplace Support Analyst",
+      "company": "Airbnb",
+      "where": "United States · Remote",
+      "score": 86,
+      "logo": "airbnb"
+    }
+  ],
+  "approve": 2,
+  "right_ui": {
+    "list": "Matching roles for your approval",
+    "list_tag": "LinkedIn Easy Apply"
+  },
+  "right_footer": "Hosted Tau submits approved LinkedIn Easy Apply applications.",
+  "evidence": "Left values come from examples/compliance.md and examples/readiness.md. At right, hosted LinkedIn Easy Apply and approval come from get-tau.com/linkedin-easy-apply-automation. The Starter daily cap is sourced from get-tau.com/pricing, checked 2026-12-09. Roles, match scores and approval clicks are fictional.",
+  "theme": {
+    "name": "Tau",
+    "gradient": [
+      "#2563eb",
+      "#6d5dfb",
+      "#9333ea"
+    ]
+  },
+  "social": {
+    "headline": "Job Application Email Claude Skills",
+    "sub": "Check employer instructions and review the draft before sending.",
+    "chips": [
+      "application-email-compliance",
+      "application-email-readiness"
+    ],
+    "foot": "Open source · MIT · get-tau.com"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "script": "skills/application-email-readiness/scripts/review_email.py",
+  "args": [
+    "input.json"
+  ],
+  "expected": "expected.md"
+}
